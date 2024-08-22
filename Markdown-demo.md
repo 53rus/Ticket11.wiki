@@ -40,3 +40,11 @@ public class Main {
 [название ссылки](https://github.com/53rus/Ticket11/wiki/Markdown-demo/_edit)
 
 ![Markdown](https://jtleek.com/modules/assets/img/toolBox/rmarkdown.png)
+
+|Column1|Column2|Column3|
+|---|---|---|
+|123|456|789|
+|qqq**eee**sa|qe _qw_ eq| eqwe 112|
+
+- [x] выбор 
+- [ ] не выбор
